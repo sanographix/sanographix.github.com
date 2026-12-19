@@ -5,7 +5,7 @@
   "author": "",
   "license": "",
   "devDependencies": {
-    "grunt": "~0.4.0",
+    "grunt": "^1.6.1",
     "grunt-contrib-less": "*",
     "grunt-contrib-watch": "*",
     "grunt-contrib-imagemin": "~0.7.1",
